@@ -88,14 +88,20 @@ Avoid:
 - Clinical ADHD explanation.
 - Generic "time blindness strikes again."
 - Slang in every line.
+- Weird AI-ish phrasing a real person would not say.
+- Meta references like "still on slide 2."
+- Coined labels like "outfit spiral" unless they are genuinely natural.
 
 Examples:
 - Good: `my appointment was at 9:15 and I was like okay, today we're normal`
 - Good: `I said I only needed 20 minutes. be so fr.`
 - Good: `my friend's bday dinner was at 7:30 and i made one tiny mistake`
+- Good: `one was too casual one was too much and one just felt wrong`
 - Weak: `At 9:03 my brain remembered traffic exists.`
 - Weak: `Time blindness strikes again.`
 - Weak: `my friend's birthday dinner was at 7:30 and i really said okay tonight we're gonna be early and hot`
+- Weak: `bc the first outfit looked bad and then suddenly every outfit looked illegal`
+- Weak: `7:23 and i was dressed but mentally i was still on slide 2`
 
 ## Feedback Handling
 

@@ -72,6 +72,9 @@ Hook preference:
 - Good: "my friend's bday dinner was at 7:30 and i made one tiny mistake"
 - Weaker: "my friend's birthday dinner was at 7:30 and i really said okay tonight we're gonna be early and hot"
 - Use abbreviations like `bday`, `tn`, and `rlly` when they make the line feel more native and reduce drag.
+- Avoid weird novelty phrasing that sounds AI-written instead of human, like "looked illegal" or coined labels like "outfit spiral."
+- Avoid meta lines a real person would not say, like references to "slide 2." If the feeling is "I'm still stuck at the first problem," say that directly.
+- If a line sounds funny because it is oddly phrased rather than because it is true, rewrite it.
 
 ## Image Rules
 

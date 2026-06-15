@@ -28,6 +28,7 @@
 - Backgrounds should be more realistic everyday environments while keeping Sophia/Jonah visually consistent from their ref sheets.
 - Hooks and image text should be very natural, casual, and a little Gen Z, like Sophia/Jonah would actually think, say, or text in the moment. Avoid overly polished or scripted joke writing.
 - Erik prefers shorter hooks with a stronger curiosity gap. Better example: `my friend's bday dinner was at 7:30 and i made one tiny mistake` over a longer explanatory hook. Use abbreviations like `bday`, `tn`, and `rlly` when they make the line punchier and more native.
+- Erik dislikes weird AI-ish phrasing in slide text, including lines like `looked illegal`, coined labels like `outfit spiral`, and meta phrasing like `still on slide 2`. Use plainer, more human wording. Captions can use fun emojis.
 - Envato JPG/PNG assets from `/Users/erikmacinnis/Downloads/AlwaysLate/EnvatoExports` were copied into `assets/envato-exports/` as a local reference library.
 - Lately slideshow docs live under `skills/lately-slideshows/`.
 - Use `skills/lately-slideshows/docs/IMAGE_STYLE.md` as the required style reference for every Lately slideshow image generation run. It defines image look/feel, realism, lighting, texture, composition, and text overlay rules.
