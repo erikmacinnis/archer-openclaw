@@ -10,6 +10,8 @@ The images should feel like expressive character illustrations placed inside bel
 
 Overall look:
 - Stylized human characters, not fully photorealistic people.
+- Character likeness from the ref sheet is the top priority. Realism should apply mainly to the environment, lighting, props, and room depth.
+- Think cartoon/stylized character composited into a believable real-world setting: expressive, clean, reference-faithful character; grounded everyday background.
 - Grounded, realistic environments with depth, practical objects, and lived-in detail.
 - Clean, readable compositions made for TikTok slideshow viewing.
 - Warm, relatable, slightly chaotic, but never visually messy enough to confuse the story.
@@ -17,6 +19,8 @@ Overall look:
 - The viewer should instantly understand where the character is, what they are doing, and how they feel.
 
 Avoid:
+- Reinterpreting Sophia/Jonah as a fully realistic person.
+- Letting realism override the character sheet's face, hair, outfit, silhouette, or proportions.
 - Flat empty cartoon backgrounds.
 - Generic stock-photo rooms.
 - Overly glossy AI-polished scenes.
@@ -32,6 +36,7 @@ Sophia:
 - Messy brown bun.
 - Warm, expressive, self-aware, anxiety-coded.
 - Keep her consistent with `refs/sophia-sheet-v1.png`.
+- Approved style target: `outputs/SOPHIA-20260614-001/slide_1_style_test_02_raw.png`.
 
 Jonah:
 - Human young man.
@@ -42,6 +47,8 @@ Jonah:
 
 For both:
 - Character must be the clear focal point.
+- Preserve the ref sheet identity first: face shape, hair shape, outfit color, silhouette, proportions, and expressive cartoon features.
+- Keep the character more illustrated than the background, similar to a stylized animated character living inside a realistic scene.
 - Use readable body language: frozen, rushing, searching, apologizing, relieved, embarrassed, proud.
 - Facial emotion should be obvious without needing the caption.
 - Keep proportions and outfit consistent across slides in a set.
@@ -97,14 +104,20 @@ Avoid:
 
 ## Realism Balance
 
-The character can be stylized. The environment should feel closer to real life.
+The character should stay stylized and reference-faithful. The environment should feel closer to real life.
 
 Target balance:
-- Character: expressive stylized illustration.
+- Character: expressive stylized illustration, clearly matching the reference sheet.
 - Background: grounded semi-realistic everyday environment.
 - Props: realistic enough to be recognizable, simplified enough not to distract.
 
 This balance matters because the posts are about real ADHD/lateness situations. The world should feel like a real place the audience has been in.
+
+Generation priority:
+1. Match the character reference sheet.
+2. Keep the character stylized/cartoon-like and expressive.
+3. Make the environment realistic, specific, and lived-in.
+4. Add natural lighting, depth, and texture without turning the character photoreal.
 
 ## Color Palette
 
@@ -144,11 +157,12 @@ Good framing:
 Use this style block or adapt it lightly for each prompt:
 
 ```text
-expressive stylized human character, consistent with the provided reference sheet,
-grounded semi-realistic everyday environment, warm natural lighting,
+expressive stylized cartoon-like human character, strongly matching the provided reference sheet,
+reference-faithful face, hair, outfit, silhouette, and proportions,
+grounded realistic everyday environment, warm natural lighting,
 clean readable composition, lived-in realistic details, subtle film grain,
 soft background texture, clear emotional expression, vertical social-media framing,
-no text in image, no watermark, no logo
+no photorealistic human reinterpretation, no text in image, no watermark, no logo
 ```
 
 Prompt pattern:
@@ -156,11 +170,12 @@ Prompt pattern:
 ```text
 <character anchor>, <emotion>, <specific action>,
 in <realistic everyday setting with 3-5 concrete story details>,
-expressive stylized human character, consistent with the provided reference sheet,
-grounded semi-realistic everyday environment, warm natural lighting,
+expressive stylized cartoon-like human character, strongly matching the provided reference sheet,
+reference-faithful face, hair, outfit, silhouette, and proportions,
+grounded realistic everyday environment, warm natural lighting,
 clean readable composition, lived-in realistic details, subtle film grain,
 soft background texture, clear emotional expression, vertical social-media framing,
-no text in image, no watermark, no logo
+no photorealistic human reinterpretation, no text in image, no watermark, no logo
 ```
 
 ## Text Style
@@ -181,7 +196,8 @@ Required:
 - Text must be readable on mobile.
 
 Text layout:
-- Default placement: lower third, unless the image composition needs top placement.
+- Default placement: a slightly raised lower third, unless the image composition needs top placement.
+- Prefer the approved `SOPHIA-20260619-style-rebuild/text_up/` treatment: bold white text, a subtle dark stroke/drop shadow, no background, and placed a little higher than the bottom-heavy first pass.
 - Keep generous margins on all sides.
 - Use a maximum text width around 78-84% of the image width.
 - Avoid placing text within roughly 8-10% of any image edge.

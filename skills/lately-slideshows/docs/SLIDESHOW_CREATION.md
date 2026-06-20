@@ -15,6 +15,7 @@ Before generating:
 - Use the approved slide text and image ideas.
 - Use the character ref sheet.
 - Use the required style direction from `IMAGE_STYLE.md`.
+- Treat the character ref sheet as higher priority than realism. The character should stay stylized/cartoon-like and ref-faithful while the environment carries the realism.
 - Generate sequentially, not in parallel.
 - Avoid speculative variants unless Erik asks for them.
 
@@ -33,11 +34,14 @@ Use:
 - Character ref sheets:
   - Sophia: `refs/sophia-sheet-v1.png`
   - Jonah: `refs/jonah-sheet-v1.png`
+- Approved Sophia style target: `outputs/SOPHIA-20260614-001/slide_1_style_test_02_raw.png`.
 
 ## Prompt Structure
 
 Each prompt should include:
 - Character anchor.
+- Explicit instruction that the character strongly matches the ref sheet.
+- Explicit instruction that the character is stylized/cartoon-like, not a photorealistic human reinterpretation.
 - Emotion.
 - Action.
 - Realistic setting with 3-5 specific details.
@@ -51,8 +55,10 @@ Pattern:
 <character anchor>, <emotion>, <specific action>,
 in <realistic setting with concrete details>,
 <style suffix>,
-vertical social-media composition, no text in image.
+vertical social-media composition, no photorealistic human reinterpretation, no text in image.
 ```
+
+If the model starts making Sophia/Jonah look like a realistic actor instead of the reference character, the whole style direction has failed. Regenerate with a stronger character-reference prompt before spending on the rest of the set.
 
 ## Overlay Rules
 
